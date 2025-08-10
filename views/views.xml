@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+	<data>
+		
+		<record id="training_module.inventory_item_action" model="ir.actions.act_window">
+			<field name="name">All Items</field>
+			<field name="res_model">inventory.item</field>
+			<field name="view_mode">tree,form</field>
+		</record>
+
+		<record id="training_module.item_subtype_action" model="ir.actions.act_window">
+			<field name="name">Item Subtypes</field>
+			<field name="res_model">item.subtype</field>
+			<field name="view_mode">tree,form</field>
+		</record>
+
+		<record id="training_module.item_type_action" model="ir.actions.act_window">
+			<field name="name">Item Types</field>
+			<field name="res_model">item.type</field>
+			<field name="view_mode">tree</field>
+		</record>
+
+		<menuitem
+			id="training_module.inventory_root_menu"
+			name="Inventory"
+			sequence="0"/>
+
+		<menuitem
+			id="training_module.inventory_item_menu"
+			name="All Items"
+			action="training_module.inventory_item_action"
+			parent="training_module.inventory_root_menu"
+			sequence="10"/>
+
+		<menuitem
+			id="training_module.configuration_menu"
+			name="Configuration"
+			parent="training_module.inventory_root_menu"
+			sequence="1000"/>
+
+			<menuitem
+				id="training_module.item_type_menu"
+				name="Item Types"
+				action="training_module.item_type_action"
+				parent="training_module.configuration_menu"
+				sequence="10"/>
+
+			<menuitem
+				id="training_module.item_subtype_menu"
+				name="Item SubTypes"
+				action="training_module.item_subtype_action"
+				parent="training_module.configuration_menu"
+				sequence="20"/>
+
+	</data>
+</odoo>

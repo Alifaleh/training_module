@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_inventory_item_user,inventory.item.user,model_inventory_item,base.group_user,1,1,1,1
+access_item_type_user,item.type.user,model_item_type,base.group_user,1,1,1,1
+access_item_subtype_user,item.subtype.user,model_item_subtype,base.group_user,1,1,1,1
